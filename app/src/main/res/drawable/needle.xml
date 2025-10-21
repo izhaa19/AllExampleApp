@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Jarum merah -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M49,50 L51,50 L51,10 L49,10 Z"/>
+    <!-- Ujung jarum -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M48,10 L52,10 L50,0 Z"/>
+</vector>

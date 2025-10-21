@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnLinearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Linear Layout" />
+
+        <Button
+            android:id="@+id/btnRelativeLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Relative Layout" />
+
+        <Button
+            android:id="@+id/btnConstraintLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Constraint Layout" />
+
+        <Button
+            android:id="@+id/btnFrameLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Frame Layout" />
+
+        <Button
+            android:id="@+id/btnTableLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Table Layout" />
+
+        <Button
+            android:id="@+id/btnMaterialDesign"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Material Design" />
+
+        <Button
+            android:id="@+id/btnScrollViewVertikal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ScrollView Vertikal" />
+
+        <Button
+            android:id="@+id/btnScrollViewHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ScrollView Horizontal" />
+
+        <Button
+            android:id="@+id/btnTugas12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tugas 12" />
+
+        <Button
+            android:id="@+id/btnListView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ListView Activity" />
+
+        <Button
+            android:id="@+id/btnAutoComplete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AutoComplete TextView" />
+
+        <Button
+            android:id="@+id/btnFragmentExample"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fragment Example" />
+
+        <Button
+            android:id="@+id/btnImpIntent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Implicit Intent App" />
+
+        <Button
+            android:id="@+id/btnExpIntent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Explicit Intent App" />
+
+        <Button
+            android:id="@+id/btnManagementFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Management File" />
+
+        <Button
+            android:id="@+id/btnImplementasiSQLite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Implementasi SQLite" />
+
+        <Button
+            android:id="@+id/btnSharedPrefDemo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Shared Preferences Demo (Acara 30)" />
+
+
+        <Button
+            android:id="@+id/btnSharedPrefLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Shared Preferences Login (Acara 31)" />
+
+        <Button
+            android:id="@+id/btnGoogleMaps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 33: Google Maps" />
+
+        <Button
+            android:id="@+id/btnGoogleMaps34"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 34: Google Maps" />
+
+        <Button
+            android:id="@+id/btnAcara35"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 35 - Sensor"/>
+
+        <Button
+            android:id="@+id/btnAcara36"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 36 - Sensor Oke" />
+
+        <Button
+            android:id="@+id/btnAcara37"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 37 - JSON" />
+
+        <Button
+            android:id="@+id/btnAcara38"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 38 - JSON"/>
+
+        <Button
+            android:id="@+id/btnAcara39"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 39 - MovieDB API"/>
+
+        <Button
+            android:id="@+id/btnAcara40"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 40 - Menu Gabungan"/>
+
+        <Button
+            android:id="@+id/btnAcara41"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 41 (LOGIN)" />
+
+        <Button
+            android:id="@+id/btnAcara42"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 42 (SIMPAN)" />
+
+        <Button
+            android:id="@+id/btnAcara43"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 43 (GET DATA)" />
+
+        <Button
+            android:id="@+id/btnAcara44"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acara 44 (UPDATE DELETE)" />
+
+
+    </LinearLayout>
+</ScrollView>

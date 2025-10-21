@@ -1,0 +1,138 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Judul Utama (Full Lebar) -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="External Storage Example"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#3F51B5"
+        android:textColor="#FFFFFF"
+        android:padding="12dp" />
+
+    <!-- Konten dengan padding -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Halaman Input -->
+        <LinearLayout
+            android:id="@+id/pageInput"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ADD TEXT"
+                android:gravity="center"
+                android:textSize="18sp"
+                android:textStyle="bold|italic"
+                android:layout_marginTop="16dp"/>
+
+            <EditText
+                android:id="@+id/editText2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:ems="10"
+                android:gravity="center"
+                android:inputType="textMultiLine"/>
+
+            <!-- Spacer untuk jarak -->
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="40dp" />
+
+            <!-- Tombol Save -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:onClick="savePrivate"
+                    android:text="SAVE AS PRIVATE"
+                    android:backgroundTint="#3F51B5"
+                    android:textColor="#FFFFFF"/>
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="16dp"
+                    android:onClick="savePublic"
+                    android:text="SAVE AS PUBLIC"
+                    android:backgroundTint="#3F51B5"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+
+            <!-- Tombol Click To View di bawah Save, posisi tengah -->
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="40dp"
+                android:onClick="openViewPage"
+                android:text="CLICK TO VIEW"
+                android:backgroundTint="#3F51B5"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+        <!-- Halaman View -->
+        <LinearLayout
+            android:id="@+id/pageView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/getText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="..."
+                android:gravity="center"
+                android:textSize="18sp"
+                android:textStyle="bold|italic"
+                android:layout_marginBottom="32dp"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:onClick="getPublic"
+                android:text="SHOW PUBLIC DATA"
+                android:backgroundTint="#3F51B5"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:onClick="getPrivate"
+                android:text="SHOW PRIVATE DATA"
+                android:backgroundTint="#3F51B5"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:onClick="backToInput"
+                android:text="BACK"
+                android:backgroundTint="#3F51B5"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

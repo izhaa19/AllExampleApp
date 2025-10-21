@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Header Ungu -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:background="#E91E63"
+        android:text="Table Layout"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:gravity="center_vertical|start"
+        android:paddingStart="16dp"
+        android:textStyle="bold"/>
+
+    <!-- Judul Login di tengah -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:gravity="center"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#8B0000"
+        android:paddingBottom="40dp"/>
+
+    <!-- TableLayout isi form -->
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1">
+
+        <!-- Username -->
+        <TableRow>
+
+            <TextView
+                android:layout_width="77dp"
+                android:layout_height="wrap_content"
+                android:text="Username" />
+
+            <EditText
+                android:id="@+id/screenName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Username"
+                android:padding="12dp"
+                android:minHeight="48dp"/>
+        </TableRow>
+
+        <!-- Password -->
+        <TableRow>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Password" />
+
+            <EditText
+                android:id="@+id/password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:padding="12dp"
+                android:minHeight="48dp"/>
+        </TableRow>
+
+        <!-- Tombol Submit -->
+        <TableRow
+            android:gravity="center"
+            android:paddingTop="16dp">
+            <Button
+                android:id="@+id/save"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SUBMIT"
+                android:backgroundTint="#6200EE"
+                android:textColor="@android:color/white"
+                android:paddingLeft="24dp"
+                android:paddingRight="24dp"/>
+        </TableRow>
+
+    </TableLayout>
+</LinearLayout>
+

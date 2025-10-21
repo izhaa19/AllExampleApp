@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        tools:context=".acara42.CreateDataActivity">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FORM TAMBAH MENU KOPI (ACARA 42)"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="32dp"/>
+
+        <ImageView
+            android:id="@+id/img_produk_placeholder"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:src="@drawable/coffee"
+            android:scaleType="centerCrop"
+            android:background="#E0E0E0"
+            android:contentDescription="Gambar produk kopi"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KLIK UNTUK UPLOAD FOTO (Simulasi)"
+            android:layout_gravity="center_horizontal"
+            android:textColor="@color/design_default_color_primary"
+            android:layout_marginBottom="24dp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Menu Kopi"
+            android:textStyle="bold"/>
+        <EditText
+            android:id="@+id/edt_nama_baru"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: Cold Brew Signature"
+            android:inputType="text"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Varian/Harga (Mapping ke kolom Email)"
+            android:textStyle="bold"/>
+        <EditText
+            android:id="@+id/edt_harga_produk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: 25000 / Less Sugar"
+            android:inputType="text"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stok Tersedia (Mapping ke kolom Password)"
+            android:textStyle="bold"/>
+        <EditText
+            android:id="@+id/edt_stok_produk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan Jumlah Stok"
+            android:inputType="number"
+            android:layout_marginBottom="48dp"/>
+
+        <Button
+            android:id="@+id/btn_simpan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SIMPAN MENU KOPI"
+            android:layout_marginTop="0dp"
+            android:backgroundTint="@color/purple_700"
+            android:textColor="@android:color/white" />
+
+        <Button
+            android:id="@+id/btn_lihat_menu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LIHAT MENU KOPI"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/teal_200"
+            android:textColor="@android:color/black" />
+
+    </LinearLayout>
+</ScrollView>

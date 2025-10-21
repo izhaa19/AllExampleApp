@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Button All Sensors -->
+        <LinearLayout
+            android:id="@+id/btnAllSensors"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="@drawable/bg_button_sensor"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:src="@drawable/chip"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="All Sensors Icon"/>
+
+            <TextView
+                android:text="All Sensors"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Button Light Sensor -->
+        <LinearLayout
+            android:id="@+id/btnLightSensor"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="@drawable/bg_button_sensor"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:src="@drawable/light"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Light Sensor Icon"/>
+
+            <TextView
+                android:text="Light Sensor"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Button Proximity Sensor -->
+        <LinearLayout
+            android:id="@+id/btnProximitySensor"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="@drawable/bg_button_sensor"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:src="@drawable/proxinity"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Proximity Sensor Icon"/>
+
+            <TextView
+                android:text="Proximity Sensor"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Button Sound Sensor -->
+        <LinearLayout
+            android:id="@+id/btnSoundSensor"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="@drawable/bg_button_sensor"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:src="@drawable/mic"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Sound Sensor Icon"/>
+
+            <TextView
+                android:text="Sound Sensor"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Button Compass Sensor -->
+        <LinearLayout
+            android:id="@+id/btnCompassSensor"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="@drawable/bg_button_sensor"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:src="@drawable/compas"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Compass Sensor Icon"/>
+
+            <TextView
+                android:text="Compass Sensor"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

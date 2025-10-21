@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Lingkaran luar -->
+    <path
+        android:fillColor="#EEEEEE"
+        android:pathData="M50,0 A50,50 0 1,1 49.9,0 Z"/>
+
+    <!-- Titik tengah -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M49,49 L51,49 L51,51 L49,51 Z"/>
+
+    <!-- Garis derajat tiap 15° -->
+    <!-- Utara 0° -->
+    <path android:fillColor="#888888" android:pathData="M50,0 L50,4 Z"/>
+    <!-- 15° -->
+    <path android:fillColor="#888888" android:pathData="M57.1,2.9 L55.5,5.5 Z"/>
+    <!-- 30° -->
+    <path android:fillColor="#888888" android:pathData="M64.3,14.3 L62,16 Z"/>
+    <!-- 45° -->
+    <path android:fillColor="#888888" android:pathData="M70.7,29.3 L68,31 Z"/>
+    <!-- 60° -->
+    <path android:fillColor="#888888" android:pathData="M75.5,46.5 L72,48 Z"/>
+    <!-- 75° -->
+    <path android:fillColor="#888888" android:pathData="M78.5,65.5 L74,66 Z"/>
+    <!-- Timur 90° -->
+    <path android:fillColor="#888888" android:pathData="M100,50 L96,50 Z"/>
+    <!-- dan seterusnya bisa ditambahkan sampai 360° -->
+
+    <!-- Huruf N -->
+    <path android:fillColor="#000000" android:pathData="M48,2 L52,2 L52,8 L48,8 Z"/>
+    <!-- Huruf E -->
+    <path android:fillColor="#000000" android:pathData="M92,48 L98,48 L98,52 L92,52 Z"/>
+    <!-- Huruf S -->
+    <path android:fillColor="#000000" android:pathData="M48,92 L52,92 L52,98 L48,98 Z"/>
+    <!-- Huruf W -->
+    <path android:fillColor="#000000" android:pathData="M2,48 L8,48 L8,52 L2,52 Z"/>
+</vector>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.allexampleapp">
+
+    <!-- 🔹 Permission untuk Storage (Android 9 ke bawah) -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <!-- 🔹 Permission untuk Android 13+ (akses media) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <!-- 🔹 Permission untuk Brigness Hp-->
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+
+    <!-- 🔹 Permission untuk lokasi -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- 🔹 Permission untuk sensor audio -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AllexampleApp"
+        android:usesCleartextTraffic="true"> <!-- 🔹 Tambahin ini -->
+
+
+        <!-- 🔹 API Key untuk Google Maps -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDh4KERJIRZgxsFm8dnTUqi_oskCDXSzeQ" />
+
+        <!-- 🔹 Activity utama (launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 🔹 Google Maps Activity -->
+        <activity
+            android:name=".acara33.MapsActivity"
+            android:exported="false"
+            android:label="@string/title_activity_maps" />
+        <activity
+            android:name=".acara34.MapActivity"
+            android:exported="false" />
+
+        <!-- 🔹 Acara 35: Sensor -->
+        <activity android:name=".acara35.MainActivity" android:exported="false" />
+        <activity android:name=".acara35.AllSensorActivity" android:exported="false" />
+        <activity android:name=".acara35.LightSensorActivity" android:exported="false" />
+        <activity android:name=".acara35.ProximitySensorActivity" android:exported="false" />
+
+        <!-- 🔹 Acara 36: Sensor -->
+        <activity android:name=".acara36.MainActivity" android:exported="false" />
+        <activity android:name=".acara36.AllSensorActivity" android:exported="false" />
+        <activity android:name=".acara36.LightSensorActivity" android:exported="false" />
+        <activity android:name=".acara36.ProximitySensorActivity" android:exported="false" />
+        <activity android:name=".acara36.SoundSensorActivity" android:exported="false" />
+        <activity android:name=".acara36.KompasSensorActivity" android:exported="false"/>
+
+        <!-- 🔹 Acara 37: JSON -->
+        <activity android:name=".acara37.JsonParseActivity" android:exported="false" />
+        <activity android:name=".acara37.JSONAPIActivity" android:exported="false" />
+        <activity android:name=".acara37.MovieDBActivity" android:exported="false" />
+        <activity android:name=".acara37.MainActivity" android:exported="false" />
+
+        <!-- Acara 38: JSON API -->
+        <activity android:name=".acara38.JSONAPIActivity" android:exported="false"/>
+        <activity android:name=".acara39.MovieDBActivity" android:exported="false"/>
+        <!-- Acara 40 -->
+        <activity android:name=".acara40.MainActivity" android:exported="false"/>
+
+
+        <!-- Acara 41: Login dengan Retrofit -->
+        <activity android:name=".acara41.MainActivity" android:exported="true"/>
+        <activity android:name=".acara41.RegisterActivity" android:exported="true"/>
+        <activity android:name=".acara41.DashboardActivity" android:exported="false"/>
+
+        <!-- Acara 42: -->
+        <activity android:name=".acara42.CreateDataActivity" android:exported="false"/>
+        <activity android:name=".acara42.MenuKopiDataActivity" android:exported="false"/>
+
+        <activity android:name=".acara43.GetDataActivity" android:exported="false" />
+        <activity android:name=".acara44.UpdateDeleteActivity" android:exported="false"/>
+
+
+
+        <!-- 🔹 Activity lain -->
+        <activity android:name=".LinearLayoutActivity" android:exported="false" />
+        <activity android:name=".RelativeLayoutActivity" android:exported="false" />
+        <activity android:name=".ConstraintLayoutActivity" android:exported="false" />
+        <activity android:name=".FrameLayoutActivity" android:exported="false" />
+        <activity android:name=".TableLayoutActivity" android:exported="false" />
+        <activity android:name=".MaterialDesignActivity" android:exported="false" />
+        <activity android:name=".ScrollViewVertikalActivity" android:exported="false" />
+        <activity android:name=".ScrollViewHorizontalActivity" android:exported="false" />
+        <activity android:name=".TugasAcara12Activity" android:exported="false" />
+        <activity android:name=".ListViewActivity" android:exported="false" />
+        <activity android:name=".AutoCompleteTextViewActivity" android:exported="false" />
+        <activity android:name=".FragmentExampleActivity" android:exported="false" />
+        <activity android:name=".ImpIntentAppActivity" android:exported="false" />
+        <activity android:name=".ExpIntentAppActivity" android:exported="false" />
+        <activity android:name=".ManagementFileActivity" android:exported="false" />
+        <activity android:name=".ImplementasiSQLiteActivity" android:exported="false" />
+        <activity android:name=".acara30.SharedPrefDemo" android:exported="false" />
+        <activity android:name=".acara31.LoginActivity" android:exported="false" />
+        <activity android:name=".acara31.RegisterActivity" android:exported="false" />
+
+        <!-- 🔹 Activity Biodata -->
+        <activity android:name=".TambahBiodata28" android:exported="false" />
+        <activity android:name=".LihatBiodata28" android:exported="false" />
+        <activity android:name=".UpdateBiodata28" android:exported="false" />
+
+    </application>
+
+</manifest>

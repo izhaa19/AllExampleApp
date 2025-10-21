@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnFirstFragment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Load First Fragment"/>
+
+    <Button
+        android:id="@+id/btnSecondFragment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Load Second Fragment"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Container bawah kosong awalnya -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/darker_gray">
+
+        <!-- First Fragment -->
+        <LinearLayout
+            android:id="@+id/layoutFirstFragment"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This is First Fragment"
+                android:textSize="25sp"
+                android:textColor="@android:color/black"/>
+
+            <Button
+                android:id="@+id/firstButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="First Fragment"
+                android:layout_marginTop="20dp"
+                android:background="@color/teal_200"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"/>
+        </LinearLayout>
+
+        <!-- Second Fragment -->
+        <LinearLayout
+            android:id="@+id/layoutSecondFragment"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="This is Second Fragment"
+                android:textSize="25sp"
+                android:textColor="@android:color/black"/>
+
+            <Button
+                android:id="@+id/secondButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Second Fragment"
+                android:layout_marginTop="20dp"
+                android:background="@color/teal_200"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"/>
+        </LinearLayout>
+
+    </FrameLayout>
+
+</LinearLayout>
