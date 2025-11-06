@@ -1,5 +1,7 @@
 package com.example.allexampleapp;
 
+// version: git-test-01 (perubahan ini hanya untuk mengetes Git, tidak memengaruhi program)
+
 import android.app.Activity;
 import android.content.Intent;
 import android.os.Bundle;
@@ -12,6 +14,8 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+
+        // Tes perubahan Git - tidak memengaruhi fungsi aplikasi
 
         findViewById(R.id.btnLinearLayout).setOnClickListener(v ->
                 startActivity(new Intent(this, LinearLayoutActivity.class)));
@@ -97,7 +101,6 @@ public class MainActivity extends Activity {
         findViewById(R.id.btnAcara40).setOnClickListener(v ->
                 startActivity(new Intent(this, com.example.allexampleapp.acara40.MainActivity.class)));
 
-
         findViewById(R.id.btnAcara41).setOnClickListener(v ->
                 startActivity(new Intent(this, com.example.allexampleapp.acara41.MainActivity.class)));
 
@@ -110,9 +113,6 @@ public class MainActivity extends Activity {
         findViewById(R.id.btnAcara44).setOnClickListener(v ->
                 startActivity(new Intent(this, com.example.allexampleapp.acara44.UpdateDeleteActivity.class)));
 
-
-
-
-
+        // End of onCreate
     }
 }
