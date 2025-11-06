@@ -10,7 +10,7 @@ public class LinearLayoutActivity extends Activity {
 
     EditText to, subject, message;
     Button send;
-
+//test github
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
