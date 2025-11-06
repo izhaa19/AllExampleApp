@@ -34,13 +34,13 @@ public class LoginActivity extends AppCompatActivity {
                     pass.equals(Preferences.getPassword(this))) {
 
                 Preferences.setLogin(this, true);
-                Toast.makeText(this, "Login berhasil!", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Login berhasil, berhasil masuk!", Toast.LENGTH_SHORT).show();
 
                 // Bisa diarahkan ke Activity lain, misalnya MainActivity
                 startActivity(new Intent(this, com.example.allexampleapp.MainActivity.class));
                 finish();
             } else {
-                Toast.makeText(this, "Username/Password salah", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Username/Password salah, silahkan masukkan ulang", Toast.LENGTH_SHORT).show();
             }
         });
     }
