@@ -1,6 +1,6 @@
 package com.example.allexampleapp;
 
-// version: git-test-01 (perubahan ini hanya untuk mengetes Git, tidak memengaruhi program)
+// version: git-test-01 (perubahan ini hanya untuk mengetes Git, tidak memengaruhi program ini)
 
 import android.app.Activity;
 import android.content.Intent;
